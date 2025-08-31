@@ -1,0 +1,22 @@
+# LangChain Core
+langchain
+langchain-core
+langchain-community
+langchain-chroma
+
+chromadb
+
+# Hugging Face Integration
+langchain-huggingface
+transformers
+huggingface-hub
+
+# Environment Variable Management
+python-dotenv
+
+# streamlit
+streamlit
+
+youtube-transcript-api
+
+sentence-transformers
