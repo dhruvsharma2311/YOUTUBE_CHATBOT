@@ -8,10 +8,11 @@ from langchain.retrievers import ContextualCompressionRetriever
 from langchain.retrievers.document_compressors import LLMChainExtractor
 from dotenv import load_dotenv
 import os
+import streamlit as st
 
 load_dotenv()
 # Get Hugging Face token
-hf_token = os.getenv("HUGGINGFACEHUB_API_TOKEN")
+hf_token = st.secrets.get("HUGGINGFACEHUB_API_TOKEN") or os.getenv("HUGGINGFACEHUB_API_TOKEN")
 if not hf_token:
     raise ValueError("HUGGINGFACEHUB_API_TOKEN not found in .env")
 
